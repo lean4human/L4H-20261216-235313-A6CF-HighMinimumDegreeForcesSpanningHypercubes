@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235313-A6CF-HighMinimumDegreeForcesSpanningHypercubes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "70ab7605cc37a051787403f5f85da4095b807e3b637fe0a88c9b5aba52a45f13",
+      "source": {
+        "revision": "820777eb5ca6f2b11751abd54c42568837880c92",
+        "path": "README.md",
+        "sha256": "e72bf773dfc54eb9d1ba93826e7542611e415c88568c3ac8129885649e7a2bb5",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős [Er93], printed p. 345, the question asking whether a single positive constant in the minimum-degree bound forces a spanning hypercube in every dimension. Erdős Problems 1035 transcribes it in the main question above the two conditional follow-ups.",
+        "prior_credit": "Paul Erdős posed the question cited on page 345. Thomas F. Bloom’s Erdős Problems entry transcribes it. The Formal Conjectures authors recorded the corresponding Lean statement."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real constant $c>0$ that works for every nonnegative integer $n$, such that every graph $G$ on exactly $2^n$ vertices with $\\delta(G)>(1-c)2^n$ contains a spanning copy of the $n$-dimensional hypercube $Q_n$ as a subgraph? The vertices of $Q_n$ are binary strings of length $n$. Two strings are adjacent in $Q_n$ exactly when they differ in one coordinate. The host graph may have additional edges.",
+          "title": "Spanning hypercubes in graphs of high minimum degree (Erdős Problem 1035)",
+          "value": "The formal statement makes the order of the quantifiers explicit and expresses the spanning cube by a bijection that takes each cube edge to an edge of the host graph."
+        },
+        "zh": {
+          "statement": "是否存在一个对所有非负整数 $n$ 都适用的实常数 $c>0$，使得每个恰有 $2^n$ 个顶点且满足 $\\delta(G)>(1-c)2^n$ 的图 $G$ 都含有一个同构于 $n$ 维超立方体 $Q_n$ 的生成子图？$Q_n$ 的顶点是长度为 $n$ 的二进制串。两个串在 $Q_n$ 中相邻当且仅当它们恰在一个坐标上不同。宿主图可以有额外的边。",
+          "title": "高最小度图中的生成超立方体（Erdős 问题 1035）",
+          "value": "形式化明确了统一常数与维数的量词顺序，并用顶点双射和保边条件精确表达生成超立方体。"
+        }
+      }
+    }
+  }
 }
